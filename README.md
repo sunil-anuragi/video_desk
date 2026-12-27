@@ -10,6 +10,8 @@ Takes a video from the day it comes in to the day its creator is paid. Built wit
 
 Then open http://127.0.0.1:8000. The first start makes the demo data, which takes a few seconds.
 
+**New laptop?** Follow [INSTALL.md](INSTALL.md).
+
 You need PHP 8.3 or newer with the SQLite extension, and Composer if there is no `vendor` folder. If this copy has a `php` folder, Windows needs nothing else. Node is not used.
 
 ## Try the whole journey
